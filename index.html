@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Built Carpentry — Custom Carpentry & Woodwork · Anaheim, OC</title>
+  <meta name="description" content="Built Carpentry — handcrafted custom furniture, cabinets, closets & finish woodwork in Anaheim and all of Orange County. Owner-operated. Free estimates." />
+  <meta name="theme-color" content="#1A1614" />
+  <meta property="og:title" content="Built Carpentry — Custom Carpentry, Built to Last" />
+  <meta property="og:description" content="Handcrafted furniture, cabinets & woodwork in Anaheim & Orange County." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+
+  <!-- subtle drifting sawdust in the hero -->
+  <canvas id="dust" aria-hidden="true"></canvas>
+
+  <!-- =====================================================
+       NAV
+  ====================================================== -->
+  <header class="nav" id="nav">
+    <a href="#top" class="nav__logo" aria-label="Built Carpentry — home">
+      <span class="nav__mark" aria-hidden="true">◧</span>
+      <span class="nav__name">BUILT<em>CARPENTRY</em></span>
+    </a>
+    <nav class="nav__links">
+      <a href="#process">Process</a>
+      <a href="#services">What We Build</a>
+      <a href="#work">Our Work</a>
+      <a href="#area">Area</a>
+    </nav>
+    <div class="nav__right">
+      <a href="tel:+17144124974" class="nav__phone">(714) 412-4974</a>
+      <a href="#quote" class="btn btn--amber btn--sm">Get a Quote</a>
+    </div>
+  </header>
+
+
+  <!-- =====================================================
+       STUDIO = HERO + SCROLL-DRIVEN ASSEMBLY (the signature)
+       Left column scrolls (hero + the 4 process steps);
+       right column is sticky and the bookcase builds shelf
+       by shelf as you scroll — real photos of the real piece.
+  ====================================================== -->
+  <section class="studio" id="studio">
+
+    <!-- the panels that scroll past -->
+    <div class="studio__panels">
+
+      <!-- ---- HERO panel ---- -->
+      <div class="panel panel--hero" id="hero">
+        <p class="eyebrow"><span class="eyebrow__line"></span> Owner-operated · Anaheim &amp; Orange County</p>
+        <h1 class="hero__title">Custom Carpentry,<br /><span class="amber">Built to Last.</span></h1>
+        <p class="hero__sub">Handcrafted furniture, cabinets &amp; woodwork — designed and built by hand in Anaheim &amp; all of Orange County.</p>
+        <div class="hero__cta">
+          <a href="#quote" class="btn btn--amber btn--lg">Request a Quote</a>
+          <a href="tel:+17144124974" class="btn btn--outline btn--lg">Call Now</a>
+        </div>
+        <p class="hero__scrollcue">Scroll — watch it come together <span>↓</span></p>
+      </div>
+
+      <!-- ---- PROCESS step panels (each scrolls a new shelf into place) ---- -->
+      <div class="panel panel--step" data-stage="1">
+        <p class="step__k">Our Process — 01</p>
+        <h2 class="step__h">We talk through<br />your vision.</h2>
+        <p class="step__p">Tell us what you're picturing — a bookcase, a closet, a kitchen. We listen, measure, and figure out exactly what'll fit your space and your style.</p>
+      </div>
+
+      <div class="panel panel--step" data-stage="2">
+        <p class="step__k">Our Process — 02</p>
+        <h2 class="step__h">Custom design<br />&amp; honest quote.</h2>
+        <p class="step__p">We design it to order and give you a clear, fair quote up front — quality materials, no surprises, free estimates every time.</p>
+      </div>
+
+      <div class="panel panel--step" data-stage="3">
+        <p class="step__k">Our Process — 03</p>
+        <h2 class="step__h">We build it<br />by hand.</h2>
+        <p class="step__p">Cut, joined, and assembled piece by piece in the shop. Every shelf, every joint, fitted with care until it's right.</p>
+      </div>
+
+      <div class="panel panel--step" data-stage="4">
+        <p class="step__k">Our Process — 04</p>
+        <h2 class="step__h">Sanded, finished<br />&amp; delivered.</h2>
+        <p class="step__p">Sanded smooth, finished to protect the wood, then delivered and installed in your home — ready to live with for decades.</p>
+      </div>
+
+    </div>
+
+    <!-- the sticky bookcase that assembles -->
+    <div class="studio__stageWrap">
+      <div class="stage" id="stage">
+        <div class="stage__frame">
+          <!-- REPLACE: these are the real piece building shelf-by-shelf -->
+          <img class="stage__img" data-i="0" src="images/build-0.png" alt="Raw bookcase frame" />
+          <img class="stage__img" data-i="1" src="images/build-1.png" alt="Bookcase with first shelf" />
+          <img class="stage__img" data-i="2" src="images/build-2.png" alt="Bookcase with top compartments" />
+          <img class="stage__img" data-i="3" src="images/build-3.png" alt="Bookcase with middle shelves" />
+          <img class="stage__img" data-i="4" src="images/build-4.png" alt="Fully built bookcase" />
+          <img class="stage__img" data-i="5" src="images/build-5.png" alt="Finished, styled bookcase" />
+          <span class="stage__shine" aria-hidden="true"></span>
+        </div>
+        <div class="stage__meta">
+          <span class="stage__dot" aria-hidden="true"></span>
+          <span class="stage__label" id="stageLabel">Raw materials</span>
+        </div>
+        <div class="stage__bar"><span class="stage__fill" id="stageFill"></span></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       WHAT WE BUILD (Services)
+  ====================================================== -->
+  <section class="section services" id="services">
+    <div class="head reveal">
+      <p class="kicker">// What we build</p>
+      <h2 class="section__h2">From a single shelf<br />to the whole room.</h2>
+    </div>
+    <div class="svc__grid">
+      <article class="svc reveal"><span class="svc__ico">🪑</span><h3>Custom Furniture</h3><p>Tables, bookcases, beds &amp; one-off pieces built to your space.</p></article>
+      <article class="svc reveal"><span class="svc__ico">🧰</span><h3>Kitchen Cabinets</h3><p>Custom cabinetry that fits perfectly and lasts for years.</p></article>
+      <article class="svc reveal"><span class="svc__ico">🚪</span><h3>Closets &amp; Built-ins</h3><p>Walk-ins, reach-ins &amp; built-in storage made to measure.</p></article>
+      <article class="svc reveal"><span class="svc__ico">🌳</span><h3>Decks &amp; Outdoor</h3><p>Decks, pergolas &amp; outdoor builds made to weather the years.</p></article>
+      <article class="svc reveal"><span class="svc__ico">📐</span><h3>Finish Carpentry</h3><p>Trim, crown molding, doors &amp; the details that elevate a home.</p></article>
+      <article class="svc reveal"><span class="svc__ico">🔨</span><h3>Repairs &amp; Restoration</h3><p>Bringing tired or broken woodwork back to its best.</p></article>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       OUR WORK (Gallery)
+       REPLACE photos: drop your own into images/ and swap the src.
+  ====================================================== -->
+  <section class="section work" id="work">
+    <div class="head reveal">
+      <p class="kicker">// Our work</p>
+      <h2 class="section__h2">Built by hand.<br />Made to be seen.</h2>
+    </div>
+    <div class="gal">
+      <!-- REPLACE: PROJECT_PHOTO_1 -->
+      <figure class="gal__item gal__item--tall reveal"><img src="images/build-5.png" alt="Finished custom bookcase" /><figcaption>Custom bookcase</figcaption></figure>
+      <!-- REPLACE: PROJECT_PHOTO_2 -->
+      <figure class="gal__item reveal"><img src="images/worker-1.png" alt="Craftsman building a piece by hand" /><figcaption>In the shop</figcaption></figure>
+      <!-- REPLACE: PROJECT_PHOTO_3 -->
+      <figure class="gal__item reveal"><img src="images/build-2.png" alt="Bookcase in progress" /><figcaption>Build in progress</figcaption></figure>
+      <!-- REPLACE: PROJECT_PHOTO_4 -->
+      <figure class="gal__item gal__item--wide reveal"><img src="images/worker-3.png" alt="Carpenters cutting lumber" /><figcaption>Cut, joined &amp; fitted</figcaption></figure>
+      <!-- REPLACE: PROJECT_PHOTO_5 -->
+      <figure class="gal__item reveal"><img src="images/worker-2.png" alt="Milling lumber" /><figcaption>Quality materials</figcaption></figure>
+      <!-- REPLACE: PROJECT_PHOTO_6 — empty slot, drop a photo here -->
+      <figure class="gal__item gal__item--slot reveal"><div class="gal__placeholder"><span>＋</span><p>Your project here</p></div></figure>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       WHY BUILT CARPENTRY (Trust)
+  ====================================================== -->
+  <section class="section why" id="why">
+    <div class="why__inner">
+      <div class="why__text reveal">
+        <p class="kicker">// Why Built Carpentry</p>
+        <h2 class="section__h2">One craftsman.<br />One standard.</h2>
+        <p class="why__lead">Built Carpentry is owner-operated — the person you talk to is the person who builds your piece. No middlemen, no cut corners. Just honest work, quality materials, and real pride in the result.</p>
+        <ul class="why__list">
+          <li>Owner-operated &amp; hands-on</li>
+          <li>Quality materials, built to last</li>
+          <li>On time &amp; on budget</li>
+          <li>Free estimates, fair pricing</li>
+        </ul>
+        <a href="#quote" class="btn btn--amber btn--lg">Start your project</a>
+      </div>
+      <!-- REPLACE: testimonials — drop real reviews in here when you have them -->
+      <div class="why__quotes reveal">
+        <figure class="testi">
+          <p>“Add your customer reviews here — this spot is ready for real testimonials.”</p>
+          <figcaption>— Review slot · add later</figcaption>
+        </figure>
+        <figure class="testi testi--ghost">
+          <p>“A second review slot, styled and waiting.”</p>
+          <figcaption>— Review slot · add later</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       SERVICE AREA
+  ====================================================== -->
+  <section class="section area" id="area">
+    <div class="head reveal">
+      <p class="kicker">// Where we work</p>
+      <h2 class="section__h2">Serving Anaheim &amp;<br />all of Orange County.</h2>
+    </div>
+    <ul class="chips reveal">
+      <li>Anaheim</li><li>Fullerton</li><li>Orange</li><li>Placentia</li><li>Yorba Linda</li><li>Brea</li><li>Santa Ana</li>
+    </ul>
+  </section>
+
+
+  <!-- =====================================================
+       GET A QUOTE (Contact)
+  ====================================================== -->
+  <section class="section quote" id="quote">
+    <div class="quote__inner">
+      <div class="quote__text reveal">
+        <p class="kicker">// Get a quote</p>
+        <h2 class="section__h2">Let's build<br />something.</h2>
+        <p class="quote__lead">Tell us about your project and we'll get right back to you with a free estimate. Prefer to talk? Call or message anytime.</p>
+        <div class="quote__direct">
+          <a href="tel:+17144124974" class="btn btn--amber btn--lg">Call (714) 412-4974</a>
+          <a href="https://wa.me/17144124974?text=Hi%2C%20I'd%20like%20a%20quote%20for%20a%20carpentry%20project" target="_blank" rel="noopener" class="btn btn--wa btn--lg">WhatsApp Us</a>
+        </div>
+      </div>
+
+      <form class="qform reveal" id="qform">
+        <label>Name
+          <input type="text" id="qName" placeholder="Your name" required />
+        </label>
+        <label>Phone
+          <input type="tel" id="qPhone" placeholder="(714) 000-0000" required />
+        </label>
+        <label>Project type
+          <select id="qType">
+            <option value="Custom furniture">Custom furniture</option>
+            <option value="Kitchen cabinets">Kitchen cabinets</option>
+            <option value="Closets / built-ins">Closets / built-ins</option>
+            <option value="Deck / outdoor">Deck / outdoor</option>
+            <option value="Finish carpentry">Finish carpentry</option>
+            <option value="Repair / restoration">Repair / restoration</option>
+            <option value="Other">Other</option>
+          </select>
+        </label>
+        <label>Tell us about it
+          <textarea id="qDesc" rows="4" placeholder="A few details about your project…"></textarea>
+        </label>
+        <button type="submit" class="btn btn--amber btn--block">Send my request →</button>
+        <p class="qform__note">Sends straight to us on WhatsApp — no account needed.</p>
+      </form>
+    </div>
+  </section>
+
+
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+  <footer class="foot">
+    <div class="foot__top">
+      <span class="foot__name">BUILT CARPENTRY</span>
+      <div class="foot__rows">
+        <a href="tel:+17144124974" class="foot__row"><span>Call</span><b>(714) 412-4974</b></a>
+        <a href="https://wa.me/17144124974" target="_blank" rel="noopener" class="foot__row"><span>WhatsApp</span><b>(714) 412-4974</b></a>
+        <a href="#quote" class="foot__row"><span>Quote</span><b>Request online</b></a>
+      </div>
+    </div>
+    <div class="foot__wordmark" aria-hidden="true">BUILT</div>
+    <p class="foot__copy">© 2026 Built Carpentry · Custom Carpentry &amp; Woodwork · Anaheim, Orange County CA</p>
+  </footer>
+
+  <!-- always-there mobile quote button -->
+  <a href="#quote" class="cta-dock">Get a Quote</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
